@@ -456,4 +456,12 @@
         Dim totaleRighe As Integer = LibTuboDataGridView.Rows.Cast(Of DataGridViewRow)().Count(Function(r) Not r.IsNewRow)
         SelezionaRigaTubo(totaleRighe - 1)
     End Sub
+
+    Private Sub StampaReportDaSelezioneToolStripMenuItem1_Click(sender As Object, e As EventArgs) Handles StampaReportDaSelezioneToolStripMenuItem1.Click
+
+    End Sub
+
+    Private Sub StampaReportElemntiToolStripMenuItem1_Click(sender As Object, e As EventArgs) Handles StampaReportElemntiToolStripMenuItem1.Click
+
+    End Sub
 End Class
