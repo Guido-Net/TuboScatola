@@ -241,8 +241,7 @@ Partial Class FormScatola
         StampaScatolaToolStripButton.ImageTransparentColor = Color.Magenta
         StampaScatolaToolStripButton.Name = "StampaScatolaToolStripButton"
         StampaScatolaToolStripButton.Size = New Size(29, 22)
-        StampaScatolaToolStripButton.Text = "ToolStripButton11"
-        StampaScatolaToolStripButton.ToolTipText = " "
+        StampaScatolaToolStripButton.Text = "Report"
         ' 
         ' StampaDaSelezioneToolStripMenuItem
         ' 

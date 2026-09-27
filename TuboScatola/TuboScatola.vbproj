@@ -17,11 +17,15 @@
   <ItemGroup>
     <None Remove="ReportScatole.rdlc" />
     <None Remove="ReportScatole_Gruppi.rdlc" />
+    <None Remove="ReportTubo.rdlc" />
+    <None Remove="ReportTubo_Gruppi.rdlc" />
   </ItemGroup>
 
   <ItemGroup>
     <EmbeddedResource Include="ReportScatole.rdlc" />
     <EmbeddedResource Include="ReportScatole_Gruppi.rdlc" />
+    <EmbeddedResource Include="ReportTubo.rdlc" />
+    <EmbeddedResource Include="ReportTubo_Gruppi.rdlc" />
   </ItemGroup>
 
   <ItemGroup>
@@ -55,6 +59,11 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>DataSetScatole.xsd</DependentUpon>
     </Compile>
+    <Compile Update="DS_Tubo.Designer.vb">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>DS_Tubo.xsd</DependentUpon>
+    </Compile>
     <Compile Update="My Project\Application.Designer.vb">
       <DesignTime>True</DesignTime>
       <AutoGen>True</AutoGen>
@@ -85,6 +94,11 @@
     <None Update="DataSetScatole.xsd">
       <Generator>MSDataSetGenerator</Generator>
       <LastGenOutput>DataSetScatole.Designer.vb</LastGenOutput>
+    </None>
+  
+    <None Update="DS_Tubo.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DS_Tubo.Designer.vb</LastGenOutput>
     </None>
     <None Update="My Project\Application.myapp">
       <Generator>MyApplicationCodeGenerator</Generator>

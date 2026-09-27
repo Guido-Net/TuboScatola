@@ -38,6 +38,9 @@ Partial Class FormTubo
         ToolStripSeparator2 = New ToolStripSeparator()
         RicercaTuboToolStripButton = New ToolStripButton()
         AnnulaRicercaTuboToolStripButton = New ToolStripButton()
+        StampaTuboToolStripButton = New ToolStripDropDownButton()
+        StampaReportDaSelezioneToolStripMenuItem = New ToolStripMenuItem()
+        StampaReportElemntiToolStripMenuItem = New ToolStripMenuItem()
         ToolStripSeparator3 = New ToolStripSeparator()
         EsportaDBTuboToolStripButton = New ToolStripButton()
         ImportaDBTuboToolStripButton = New ToolStripButton()
@@ -58,9 +61,6 @@ Partial Class FormTubo
         NoteTuboTextBox = New TextBox()
         TipoTuboComboBox = New ComboBox()
         LibTuboDataGridView = New DataGridView()
-        StampaTuboToolStripButton = New ToolStripDropDownButton()
-        StampaReportDaSelezioneToolStripMenuItem1 = New ToolStripMenuItem()
-        StampaReportElemntiToolStripMenuItem1 = New ToolStripMenuItem()
         TuboToolStrip.SuspendLayout()
         NotificaTuboStatusStrip.SuspendLayout()
         CType(LibTuboDataGridView, ComponentModel.ISupportInitialize).BeginInit()
@@ -202,6 +202,28 @@ Partial Class FormTubo
         AnnulaRicercaTuboToolStripButton.Name = "AnnulaRicercaTuboToolStripButton"
         AnnulaRicercaTuboToolStripButton.Size = New Size(23, 22)
         AnnulaRicercaTuboToolStripButton.Text = "Annulla ricerca"
+        ' 
+        ' StampaTuboToolStripButton
+        ' 
+        StampaTuboToolStripButton.DisplayStyle = ToolStripItemDisplayStyle.Image
+        StampaTuboToolStripButton.DropDownItems.AddRange(New ToolStripItem() {StampaReportDaSelezioneToolStripMenuItem, StampaReportElemntiToolStripMenuItem})
+        StampaTuboToolStripButton.Image = CType(resources.GetObject("StampaTuboToolStripButton.Image"), Image)
+        StampaTuboToolStripButton.ImageTransparentColor = Color.Magenta
+        StampaTuboToolStripButton.Name = "StampaTuboToolStripButton"
+        StampaTuboToolStripButton.Size = New Size(29, 22)
+        StampaTuboToolStripButton.Text = "Report"
+        ' 
+        ' StampaReportDaSelezioneToolStripMenuItem
+        ' 
+        StampaReportDaSelezioneToolStripMenuItem.Name = "StampaReportDaSelezioneToolStripMenuItem"
+        StampaReportDaSelezioneToolStripMenuItem.Size = New Size(219, 22)
+        StampaReportDaSelezioneToolStripMenuItem.Text = "Stampa Report da selezione"
+        ' 
+        ' StampaReportElemntiToolStripMenuItem
+        ' 
+        StampaReportElemntiToolStripMenuItem.Name = "StampaReportElemntiToolStripMenuItem"
+        StampaReportElemntiToolStripMenuItem.Size = New Size(219, 22)
+        StampaReportElemntiToolStripMenuItem.Text = "Stampa Report elemnti"
         ' 
         ' ToolStripSeparator3
         ' 
@@ -368,28 +390,6 @@ Partial Class FormTubo
         LibTuboDataGridView.Size = New Size(587, 150)
         LibTuboDataGridView.TabIndex = 18
         ' 
-        ' StampaTuboToolStripButton
-        ' 
-        StampaTuboToolStripButton.DisplayStyle = ToolStripItemDisplayStyle.Image
-        StampaTuboToolStripButton.DropDownItems.AddRange(New ToolStripItem() {StampaReportDaSelezioneToolStripMenuItem1, StampaReportElemntiToolStripMenuItem1})
-        StampaTuboToolStripButton.Image = CType(resources.GetObject("StampaTuboToolStripButton.Image"), Image)
-        StampaTuboToolStripButton.ImageTransparentColor = Color.Magenta
-        StampaTuboToolStripButton.Name = "StampaTuboToolStripButton"
-        StampaTuboToolStripButton.Size = New Size(29, 22)
-        StampaTuboToolStripButton.Text = "ToolStripButton11"
-        ' 
-        ' StampaReportDaSelezioneToolStripMenuItem1
-        ' 
-        StampaReportDaSelezioneToolStripMenuItem1.Name = "StampaReportDaSelezioneToolStripMenuItem1"
-        StampaReportDaSelezioneToolStripMenuItem1.Size = New Size(219, 22)
-        StampaReportDaSelezioneToolStripMenuItem1.Text = "Stampa Report da selezione"
-        ' 
-        ' StampaReportElemntiToolStripMenuItem1
-        ' 
-        StampaReportElemntiToolStripMenuItem1.Name = "StampaReportElemntiToolStripMenuItem1"
-        StampaReportElemntiToolStripMenuItem1.Size = New Size(219, 22)
-        StampaReportElemntiToolStripMenuItem1.Text = "Stampa Report elemnti"
-        ' 
         ' FormTubo
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
@@ -460,6 +460,6 @@ Partial Class FormTubo
     Friend WithEvents TipoTuboComboBox As ComboBox
     Friend WithEvents LibTuboDataGridView As DataGridView
     Friend WithEvents StampaTuboToolStripButton As ToolStripDropDownButton
-    Friend WithEvents StampaReportDaSelezioneToolStripMenuItem1 As ToolStripMenuItem
-    Friend WithEvents StampaReportElemntiToolStripMenuItem1 As ToolStripMenuItem
+    Friend WithEvents StampaReportDaSelezioneToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents StampaReportElemntiToolStripMenuItem As ToolStripMenuItem
 End Class

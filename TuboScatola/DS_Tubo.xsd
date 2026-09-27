@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DS_Tubo" targetNamespace="http://tempuri.org/DS_Tubo.xsd" xmlns:mstns="http://tempuri.org/DS_Tubo.xsd" xmlns="http://tempuri.org/DS_Tubo.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DS_Tubo" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="DS_Tubo" msprop:Generator_DataSetName="DS_Tubo">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="LibTubo" msprop:Generator_RowEvHandlerName="LibTuboRowChangeEventHandler" msprop:Generator_RowDeletedName="LibTuboRowDeleted" msprop:Generator_RowDeletingName="LibTuboRowDeleting" msprop:Generator_RowEvArgName="LibTuboRowChangeEvent" msprop:Generator_TablePropName="LibTubo" msprop:Generator_RowChangedName="LibTuboRowChanged" msprop:Generator_RowChangingName="LibTuboRowChanging" msprop:Generator_TableClassName="LibTuboDataTable" msprop:Generator_RowClassName="LibTuboRow" msprop:Generator_TableVarName="tableLibTubo" msprop:Generator_UserTableName="LibTubo">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Marca" msprop:Generator_ColumnPropNameInRow="Marca" msprop:Generator_ColumnPropNameInTable="MarcaColumn" msprop:Generator_ColumnVarNameInTable="columnMarca" msprop:Generator_UserColumnName="Marca" type="xs:string" minOccurs="0" />
+              <xs:element name="TipoTubo" msprop:Generator_ColumnPropNameInRow="TipoTubo" msprop:Generator_ColumnPropNameInTable="TipoTuboColumn" msprop:Generator_ColumnVarNameInTable="columnTipoTubo" msprop:Generator_UserColumnName="TipoTubo" type="xs:string" minOccurs="0" />
+              <xs:element name="DiamEst" msprop:Generator_ColumnPropNameInRow="DiamEst" msprop:Generator_ColumnPropNameInTable="DiamEstColumn" msprop:Generator_ColumnVarNameInTable="columnDiamEst" msprop:Generator_UserColumnName="DiamEst" type="xs:decimal" minOccurs="0" />
+              <xs:element name="DiamInt" msprop:Generator_ColumnPropNameInRow="DiamInt" msprop:Generator_ColumnPropNameInTable="DiamIntColumn" msprop:Generator_ColumnVarNameInTable="columnDiamInt" msprop:Generator_UserColumnName="DiamInt" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Note" msprop:Generator_ColumnPropNameInRow="Note" msprop:Generator_ColumnPropNameInTable="NoteColumn" msprop:Generator_ColumnVarNameInTable="columnNote" msprop:Generator_UserColumnName="Note" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

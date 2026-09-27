@@ -457,11 +457,53 @@
         SelezionaRigaTubo(totaleRighe - 1)
     End Sub
 
-    Private Sub StampaReportDaSelezioneToolStripMenuItem1_Click(sender As Object, e As EventArgs) Handles StampaReportDaSelezioneToolStripMenuItem1.Click
+    ' --- STAMPA ELEMENTO SELEZIONATO ---
+    Private Sub StampaReportDaSelezioneToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles StampaReportDaSelezioneToolStripMenuItem.Click
+        If LibTuboDataGridView.CurrentRow IsNot Nothing Then
+            Dim dt As New DataTable()
+            dt.Columns.Add("Marca", GetType(String))
+            dt.Columns.Add("TipoTubo", GetType(String))
+            dt.Columns.Add("DiamEst", GetType(Decimal))
+            dt.Columns.Add("DiamInt", GetType(Decimal))
+            dt.Columns.Add("Note", GetType(String))
 
+            Dim row As DataRow = dt.NewRow()
+            ' Recupero i valori dalle celle della riga selezionata
+            row("Marca") = LibTuboDataGridView.CurrentRow.Cells("Marca").Value.ToString()
+            row("TipoTubo") = LibTuboDataGridView.CurrentRow.Cells("TipoTubo").Value.ToString()
+            row("DiamEst") = Convert.ToDecimal(LibTuboDataGridView.CurrentRow.Cells("DiamEst").Value)
+            row("DiamInt") = Convert.ToDecimal(LibTuboDataGridView.CurrentRow.Cells("DiamInt").Value)
+            row("Note") = If(LibTuboDataGridView.CurrentRow.Cells("Note").Value IsNot DBNull.Value, LibTuboDataGridView.CurrentRow.Cells("Note").Value.ToString(), "")
+            dt.Rows.Add(row)
+
+            ' Avvio FormStampa per il singolo tubo
+            Dim frm As New FormStampa()
+            frm.ModalitaStampa = "SINGOLO_TUBO"
+            frm.DatiDaStampare = dt
+            frm.ShowDialog()
+        Else
+            MessageBox.Show("Seleziona prima un tubo dalla lista per poterlo stampare.", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Information)
+        End If
     End Sub
 
-    Private Sub StampaReportElemntiToolStripMenuItem1_Click(sender As Object, e As EventArgs) Handles StampaReportElemntiToolStripMenuItem1.Click
+    ' --- STAMPA TUTTI GLI ELEMENTI (RAGGRUPPATI/ELENCO) ---
+    Private Sub StampaReportElemntiToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles StampaReportElemntiToolStripMenuItem.Click
+        Dim dt As DataTable = Nothing
 
+        ' Estrazione sicura della sorgente dati se usi BindingSource o DataTable
+        If TypeOf LibTuboDataGridView.DataSource Is BindingSource Then
+            dt = CType(CType(LibTuboDataGridView.DataSource, BindingSource).DataSource, DataTable)
+        ElseIf TypeOf LibTuboDataGridView.DataSource Is DataTable Then
+            dt = CType(LibTuboDataGridView.DataSource, DataTable)
+        End If
+
+        If dt IsNot Nothing AndAlso dt.Rows.Count > 0 Then
+            Dim frm As New FormStampa()
+            frm.ModalitaStampa = "GRUPPI_TUBO"
+            frm.DatiDaStampare = dt
+            frm.ShowDialog()
+        Else
+            MessageBox.Show("Non ci sono dati da stampare.", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Information)
+        End If
     End Sub
 End Class

@@ -441,7 +441,9 @@
                               <TextRuns>
                                 <TextRun>
                                   <Value>=Fields!Larghezza.Value</Value>
-                                  <Style />
+                                  <Style>
+                                    <Format>N2</Format>
+                                  </Style>
                                 </TextRun>
                               </TextRuns>
                               <Style>
@@ -473,7 +475,9 @@
                               <TextRuns>
                                 <TextRun>
                                   <Value>=Fields!Altezza.Value</Value>
-                                  <Style />
+                                  <Style>
+                                    <Format>N2</Format>
+                                  </Style>
                                 </TextRun>
                               </TextRuns>
                               <Style>
@@ -505,7 +509,9 @@
                               <TextRuns>
                                 <TextRun>
                                   <Value>=Fields!Profondita.Value</Value>
-                                  <Style />
+                                  <Style>
+                                    <Format>N2</Format>
+                                  </Style>
                                 </TextRun>
                               </TextRuns>
                               <Style>
@@ -810,7 +816,9 @@
                               <TextRuns>
                                 <TextRun>
                                   <Value>=Fields!SettoreLargSopraSotto.Value</Value>
-                                  <Style />
+                                  <Style>
+                                    <Format>N2</Format>
+                                  </Style>
                                 </TextRun>
                               </TextRuns>
                               <Style>
@@ -842,7 +850,9 @@
                               <TextRuns>
                                 <TextRun>
                                   <Value>=Fields!SettoreAltSopraSotto.Value</Value>
-                                  <Style />
+                                  <Style>
+                                    <Format>N2</Format>
+                                  </Style>
                                 </TextRun>
                               </TextRuns>
                               <Style>
@@ -874,7 +884,9 @@
                               <TextRuns>
                                 <TextRun>
                                   <Value>=Fields!SettoreLargLaterali.Value</Value>
-                                  <Style />
+                                  <Style>
+                                    <Format>N2</Format>
+                                  </Style>
                                 </TextRun>
                               </TextRuns>
                               <Style>
@@ -906,7 +918,9 @@
                               <TextRuns>
                                 <TextRun>
                                   <Value>=Fields!SettoreAltLaterali.Value</Value>
-                                  <Style />
+                                  <Style>
+                                    <Format>N2</Format>
+                                  </Style>
                                 </TextRun>
                               </TextRuns>
                               <Style>
@@ -1312,7 +1326,9 @@
                               <TextRuns>
                                 <TextRun>
                                   <Value>=Fields!VolumeTotale.Value</Value>
-                                  <Style />
+                                  <Style>
+                                    <Format>N2</Format>
+                                  </Style>
                                 </TextRun>
                               </TextRuns>
                               <Style>
@@ -1344,7 +1360,9 @@
                               <TextRuns>
                                 <TextRun>
                                   <Value>=Fields!VolumeScomparto.Value</Value>
-                                  <Style />
+                                  <Style>
+                                    <Format>N2</Format>
+                                  </Style>
                                 </TextRun>
                               </TextRuns>
                               <Style>
@@ -1376,7 +1394,9 @@
                               <TextRuns>
                                 <TextRun>
                                   <Value>=Fields!AreaUtileSS.Value</Value>
-                                  <Style />
+                                  <Style>
+                                    <Format>N2</Format>
+                                  </Style>
                                 </TextRun>
                               </TextRuns>
                               <Style>
@@ -1408,7 +1428,9 @@
                               <TextRuns>
                                 <TextRun>
                                   <Value>=Fields!AreaUtileLaterale.Value</Value>
-                                  <Style />
+                                  <Style>
+                                    <Format>N2</Format>
+                                  </Style>
                                 </TextRun>
                               </TextRuns>
                               <Style>
