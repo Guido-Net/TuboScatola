@@ -406,7 +406,6 @@
                         <PaddingBottom>2pt</PaddingBottom>
                       </Style>
                     </Textbox>
-                    <rd:Selected>true</rd:Selected>
                   </CellContents>
                 </TablixCell>
               </TablixCells>
@@ -738,6 +737,18 @@
         <Field Name="DiamInt">
           <DataField>DiamInt</DataField>
           <rd:TypeName>System.Decimal</rd:TypeName>
+        </Field>
+        <Field Name="AreaEst">
+          <DataField>AreaEst</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="AreaInt">
+          <DataField>AreaInt</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Spessore">
+          <DataField>Spessore</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
         </Field>
         <Field Name="Note">
           <DataField>Note</DataField>

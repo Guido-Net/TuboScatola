@@ -26,6 +26,9 @@
         TipoTuboComboBox.SelectedIndex = -1
         DiamEstTextBox.Clear()
         DiamIntTextBox.Clear()
+        AreaEstTextBox.Clear()
+        AreaIntTextBox.Clear()
+        SpessoreTextBox.Clear()
         NoteTuboTextBox.Clear()
     End Sub
 
@@ -70,11 +73,12 @@
                 Dim querySql As String
 
                 If IDCorrente = 0 Then
-                    querySql = "INSERT INTO LibTubi (Marca, TipoTubo, DiamEst, DiamInt, Note) " &
-                               "VALUES (@marca, @tipo, @diamEst, @diamInt, @note)"
+                    querySql = "INSERT INTO LibTubi (Marca, TipoTubo, DiamEst, DiamInt, AreaEst, AreaInt, Spessore, Note) " &
+               "VALUES (@marca, @tipo, @diamEst, @diamInt, @areaEst, @areaInt, @spessore, @note)"
                 Else
-                    querySql = "UPDATE LibTubi SET Marca=@marca, TipoTubo=@tipo, DiamEst=@diamEst, DiamInt=@diamInt, Note=@note " &
-                               "WHERE Id=@id"
+                    querySql = "UPDATE LibTubi SET Marca=@marca, TipoTubo=@tipo, DiamEst=@diamEst, DiamInt=@diamInt, " &
+               "AreaEst=@areaEst, AreaInt=@areaInt, Spessore=@spessore, Note=@note " &
+               "WHERE Id=@id"
                 End If
 
                 Using comando As New Microsoft.Data.SqlClient.SqlCommand(querySql, connessione)
@@ -82,6 +86,9 @@
                     comando.Parameters.AddWithValue("@tipo", TipoTuboComboBox.Text.Trim())
                     comando.Parameters.AddWithValue("@diamEst", ConvertiInDecimale(DiamEstTextBox.Text))
                     comando.Parameters.AddWithValue("@diamInt", ConvertiInDecimale(DiamIntTextBox.Text))
+                    comando.Parameters.AddWithValue("@areaEst", ConvertiInDecimale(AreaEstTextBox.Text))
+                    comando.Parameters.AddWithValue("@areaInt", ConvertiInDecimale(AreaIntTextBox.Text))
+                    comando.Parameters.AddWithValue("@spessore", ConvertiInDecimale(SpessoreTextBox.Text))
                     comando.Parameters.AddWithValue("@note", NoteTuboTextBox.Text.Trim())
 
                     If IDCorrente <> 0 Then
@@ -187,6 +194,9 @@
             DiamIntTextBox.Text = If(rigaSelezionata.Cells("DiamInt").Value?.ToString(), "")
             NoteTuboTextBox.Text = If(rigaSelezionata.Cells("Note").Value?.ToString(), "")
 
+            ' Calcola/aggiorna subito le aree e lo spessore a video
+            CalcolaGeometriaTubo()
+
             NotificaTuboToolStripStatusLabel.Text = "Tubo selezionato: " & TipoTuboComboBox.Text & " Ø" & DiamEstTextBox.Text
             NotificaTuboLabel.Text = "Record tubo selezionato..."
         End If
@@ -277,16 +287,25 @@
                                 comandoDelete.ExecuteNonQuery()
                             End Using
 
-                            Dim queryInsert As String = "INSERT INTO LibTubi (Marca, TipoTubo, DiamEst, DiamInt, Note) " &
-                                                       "VALUES (@marca, @tipo, @diamEst, @diamInt, @note)"
+                            Dim queryInsert As String = "INSERT INTO LibTubi (Marca, TipoTubo, DiamEst, DiamInt, AreaEst, AreaInt, Spessore, Note) " &
+                           "VALUES (@marca, @tipo, @diamEst, @diamInt, @areaEst, @areaInt, @spessore, @note)"
 
                             Using comandoInsert As New Microsoft.Data.SqlClient.SqlCommand(queryInsert, connessione, transazione)
                                 For Each rigaXml As DataRow In tabellaXml.Rows
+                                    Dim dEst As Double = If(rigaXml.Table.Columns.Contains("DiamEst"), Convert.ToDouble(rigaXml("DiamEst")), 0)
+                                    Dim dInt As Double = If(rigaXml.Table.Columns.Contains("DiamInt"), Convert.ToDouble(rigaXml("DiamInt")), 0)
+                                    Dim aEst As Double = If(rigaXml.Table.Columns.Contains("AreaEst") AndAlso Convert.ToDouble(rigaXml("AreaEst")) > 0, Convert.ToDouble(rigaXml("AreaEst")), Math.Round(Math.PI * Math.Pow(dEst / 2.0, 2), 2))
+                                    Dim aInt As Double = If(rigaXml.Table.Columns.Contains("AreaInt") AndAlso Convert.ToDouble(rigaXml("AreaInt")) > 0, Convert.ToDouble(rigaXml("AreaInt")), Math.Round(Math.PI * Math.Pow(dInt / 2.0, 2), 2))
+                                    Dim spes As Double = If(rigaXml.Table.Columns.Contains("Spessore") AndAlso Convert.ToDouble(rigaXml("Spessore")) > 0, Convert.ToDouble(rigaXml("Spessore")), Math.Round((dEst - dInt) / 2.0, 2))
+
                                     comandoInsert.Parameters.Clear()
                                     comandoInsert.Parameters.AddWithValue("@marca", If(rigaXml.Table.Columns.Contains("Marca"), rigaXml("Marca"), DBNull.Value))
                                     comandoInsert.Parameters.AddWithValue("@tipo", If(rigaXml.Table.Columns.Contains("TipoTubo"), rigaXml("TipoTubo"), DBNull.Value))
-                                    comandoInsert.Parameters.AddWithValue("@diamEst", If(rigaXml.Table.Columns.Contains("DiamEst"), rigaXml("DiamEst"), 0))
-                                    comandoInsert.Parameters.AddWithValue("@diamInt", If(rigaXml.Table.Columns.Contains("DiamInt"), rigaXml("DiamInt"), 0))
+                                    comandoInsert.Parameters.AddWithValue("@diamEst", dEst)
+                                    comandoInsert.Parameters.AddWithValue("@diamInt", dInt)
+                                    comandoInsert.Parameters.AddWithValue("@areaEst", aEst)
+                                    comandoInsert.Parameters.AddWithValue("@areaInt", aInt)
+                                    comandoInsert.Parameters.AddWithValue("@spessore", spes)
                                     comandoInsert.Parameters.AddWithValue("@note", If(rigaXml.Table.Columns.Contains("Note"), rigaXml("Note"), DBNull.Value))
                                     comandoInsert.ExecuteNonQuery()
                                 Next
@@ -465,6 +484,9 @@
             dt.Columns.Add("TipoTubo", GetType(String))
             dt.Columns.Add("DiamEst", GetType(Decimal))
             dt.Columns.Add("DiamInt", GetType(Decimal))
+            dt.Columns.Add("AreaEst", GetType(Decimal))
+            dt.Columns.Add("AreaInt", GetType(Decimal))
+            dt.Columns.Add("Spessore", GetType(Decimal))
             dt.Columns.Add("Note", GetType(String))
 
             Dim row As DataRow = dt.NewRow()
@@ -473,6 +495,9 @@
             row("TipoTubo") = LibTuboDataGridView.CurrentRow.Cells("TipoTubo").Value.ToString()
             row("DiamEst") = Convert.ToDecimal(LibTuboDataGridView.CurrentRow.Cells("DiamEst").Value)
             row("DiamInt") = Convert.ToDecimal(LibTuboDataGridView.CurrentRow.Cells("DiamInt").Value)
+            row("AreaEst") = Convert.ToDecimal(LibTuboDataGridView.CurrentRow.Cells("AreaEst").Value)
+            row("AreaInt") = Convert.ToDecimal(LibTuboDataGridView.CurrentRow.Cells("AreaInt").Value)
+            row("Spessore") = Convert.ToDecimal(LibTuboDataGridView.CurrentRow.Cells("Spessore").Value)
             row("Note") = If(LibTuboDataGridView.CurrentRow.Cells("Note").Value IsNot DBNull.Value, LibTuboDataGridView.CurrentRow.Cells("Note").Value.ToString(), "")
             dt.Rows.Add(row)
 
@@ -505,5 +530,32 @@
         Else
             MessageBox.Show("Non ci sono dati da stampare.", "Attenzione", MessageBoxButtons.OK, MessageBoxIcon.Information)
         End If
+    End Sub
+
+    ' --- CALCOLO AUTOMATICO SUPERFICI E SPESSORE ---
+    Private Sub CalcolaGeometriaTubo()
+        Dim diamEst As Decimal = ConvertiInDecimale(DiamEstTextBox.Text)
+        Dim diamInt As Decimal = ConvertiInDecimale(DiamIntTextBox.Text)
+
+        If diamEst > 0 AndAlso diamInt > 0 AndAlso diamEst >= diamInt Then
+            Dim rEst As Double = CDbl(diamEst) / 2.0
+            Dim rInt As Double = CDbl(diamInt) / 2.0
+
+            Dim areaEst As Double = Math.PI * Math.Pow(rEst, 2)
+            Dim areaInt As Double = Math.PI * Math.Pow(rInt, 2)
+            Dim spessore As Double = (CDbl(diamEst) - CDbl(diamInt)) / 2.0
+
+            AreaEstTextBox.Text = Math.Round(areaEst, 2).ToString("N2")
+            AreaIntTextBox.Text = Math.Round(areaInt, 2).ToString("N2")
+            SpessoreTextBox.Text = Math.Round(spessore, 2).ToString("N2")
+        Else
+            AreaEstTextBox.Text = "0,00"
+            AreaIntTextBox.Text = "0,00"
+            SpessoreTextBox.Text = "0,00"
+        End If
+    End Sub
+
+    Private Sub DiametriTextBox_TextChanged(sender As Object, e As EventArgs) Handles DiamEstTextBox.TextChanged, DiamIntTextBox.TextChanged
+        CalcolaGeometriaTubo()
     End Sub
 End Class

@@ -294,6 +294,12 @@ Namespace TuboScatola
             
             Private columnDiamInt As Global.System.Data.DataColumn
             
+            Private columnAreaEst As Global.System.Data.DataColumn
+            
+            Private columnAreaInt As Global.System.Data.DataColumn
+            
+            Private columnSpessore As Global.System.Data.DataColumn
+            
             Private columnNote As Global.System.Data.DataColumn
             
             <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
@@ -367,6 +373,30 @@ Namespace TuboScatola
             
             <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
              Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")>  _
+            Public ReadOnly Property AreaEstColumn() As Global.System.Data.DataColumn
+                Get
+                    Return Me.columnAreaEst
+                End Get
+            End Property
+            
+            <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+             Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")>  _
+            Public ReadOnly Property AreaIntColumn() As Global.System.Data.DataColumn
+                Get
+                    Return Me.columnAreaInt
+                End Get
+            End Property
+            
+            <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+             Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")>  _
+            Public ReadOnly Property SpessoreColumn() As Global.System.Data.DataColumn
+                Get
+                    Return Me.columnSpessore
+                End Get
+            End Property
+            
+            <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+             Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")>  _
             Public ReadOnly Property NoteColumn() As Global.System.Data.DataColumn
                 Get
                     Return Me.columnNote
@@ -410,9 +440,9 @@ Namespace TuboScatola
             
             <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
              Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")>  _
-            Public Overloads Function AddLibTuboRow(ByVal Marca As String, ByVal TipoTubo As String, ByVal DiamEst As Decimal, ByVal DiamInt As Decimal, ByVal Note As String) As LibTuboRow
+            Public Overloads Function AddLibTuboRow(ByVal Marca As String, ByVal TipoTubo As String, ByVal DiamEst As Decimal, ByVal DiamInt As Decimal, ByVal AreaEst As String, ByVal AreaInt As String, ByVal Spessore As String, ByVal Note As String) As LibTuboRow
                 Dim rowLibTuboRow As LibTuboRow = CType(Me.NewRow,LibTuboRow)
-                Dim columnValuesArray() As Object = New Object() {Marca, TipoTubo, DiamEst, DiamInt, Note}
+                Dim columnValuesArray() As Object = New Object() {Marca, TipoTubo, DiamEst, DiamInt, AreaEst, AreaInt, Spessore, Note}
                 rowLibTuboRow.ItemArray = columnValuesArray
                 Me.Rows.Add(rowLibTuboRow)
                 Return rowLibTuboRow
@@ -439,6 +469,9 @@ Namespace TuboScatola
                 Me.columnTipoTubo = MyBase.Columns("TipoTubo")
                 Me.columnDiamEst = MyBase.Columns("DiamEst")
                 Me.columnDiamInt = MyBase.Columns("DiamInt")
+                Me.columnAreaEst = MyBase.Columns("AreaEst")
+                Me.columnAreaInt = MyBase.Columns("AreaInt")
+                Me.columnSpessore = MyBase.Columns("Spessore")
                 Me.columnNote = MyBase.Columns("Note")
             End Sub
             
@@ -453,6 +486,12 @@ Namespace TuboScatola
                 MyBase.Columns.Add(Me.columnDiamEst)
                 Me.columnDiamInt = New Global.System.Data.DataColumn("DiamInt", GetType(Decimal), Nothing, Global.System.Data.MappingType.Element)
                 MyBase.Columns.Add(Me.columnDiamInt)
+                Me.columnAreaEst = New Global.System.Data.DataColumn("AreaEst", GetType(String), Nothing, Global.System.Data.MappingType.Element)
+                MyBase.Columns.Add(Me.columnAreaEst)
+                Me.columnAreaInt = New Global.System.Data.DataColumn("AreaInt", GetType(String), Nothing, Global.System.Data.MappingType.Element)
+                MyBase.Columns.Add(Me.columnAreaInt)
+                Me.columnSpessore = New Global.System.Data.DataColumn("Spessore", GetType(String), Nothing, Global.System.Data.MappingType.Element)
+                MyBase.Columns.Add(Me.columnSpessore)
                 Me.columnNote = New Global.System.Data.DataColumn("Note", GetType(String), Nothing, Global.System.Data.MappingType.Element)
                 MyBase.Columns.Add(Me.columnNote)
             End Sub
@@ -661,6 +700,51 @@ Namespace TuboScatola
             
             <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
              Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")>  _
+            Public Property AreaEst() As String
+                Get
+                    Try 
+                        Return CType(Me(Me.tableLibTubo.AreaEstColumn),String)
+                    Catch e As Global.System.InvalidCastException
+                        Throw New Global.System.Data.StrongTypingException("Il valore della colonna 'AreaEst' nella tabella 'LibTubo' è DBNull.", e)
+                    End Try
+                End Get
+                Set
+                    Me(Me.tableLibTubo.AreaEstColumn) = value
+                End Set
+            End Property
+            
+            <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+             Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")>  _
+            Public Property AreaInt() As String
+                Get
+                    Try 
+                        Return CType(Me(Me.tableLibTubo.AreaIntColumn),String)
+                    Catch e As Global.System.InvalidCastException
+                        Throw New Global.System.Data.StrongTypingException("Il valore della colonna 'AreaInt' nella tabella 'LibTubo' è DBNull.", e)
+                    End Try
+                End Get
+                Set
+                    Me(Me.tableLibTubo.AreaIntColumn) = value
+                End Set
+            End Property
+            
+            <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+             Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")>  _
+            Public Property Spessore() As String
+                Get
+                    Try 
+                        Return CType(Me(Me.tableLibTubo.SpessoreColumn),String)
+                    Catch e As Global.System.InvalidCastException
+                        Throw New Global.System.Data.StrongTypingException("Il valore della colonna 'Spessore' nella tabella 'LibTubo' è DBNull.", e)
+                    End Try
+                End Get
+                Set
+                    Me(Me.tableLibTubo.SpessoreColumn) = value
+                End Set
+            End Property
+            
+            <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+             Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")>  _
             Public Property Note() As String
                 Get
                     Try 
@@ -720,6 +804,42 @@ Namespace TuboScatola
              Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")>  _
             Public Sub SetDiamIntNull()
                 Me(Me.tableLibTubo.DiamIntColumn) = Global.System.Convert.DBNull
+            End Sub
+            
+            <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+             Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")>  _
+            Public Function IsAreaEstNull() As Boolean
+                Return Me.IsNull(Me.tableLibTubo.AreaEstColumn)
+            End Function
+            
+            <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+             Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")>  _
+            Public Sub SetAreaEstNull()
+                Me(Me.tableLibTubo.AreaEstColumn) = Global.System.Convert.DBNull
+            End Sub
+            
+            <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+             Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")>  _
+            Public Function IsAreaIntNull() As Boolean
+                Return Me.IsNull(Me.tableLibTubo.AreaIntColumn)
+            End Function
+            
+            <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+             Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")>  _
+            Public Sub SetAreaIntNull()
+                Me(Me.tableLibTubo.AreaIntColumn) = Global.System.Convert.DBNull
+            End Sub
+            
+            <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+             Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")>  _
+            Public Function IsSpessoreNull() As Boolean
+                Return Me.IsNull(Me.tableLibTubo.SpessoreColumn)
+            End Function
+            
+            <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
+             Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Data.Design.TypedDataSetGenerator", "17.0.0.0")>  _
+            Public Sub SetSpessoreNull()
+                Me(Me.tableLibTubo.SpessoreColumn) = Global.System.Convert.DBNull
             End Sub
             
             <Global.System.Diagnostics.DebuggerNonUserCodeAttribute(),  _
