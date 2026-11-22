@@ -61,6 +61,12 @@ Partial Class FormTubo
         NoteTuboTextBox = New TextBox()
         TipoTuboComboBox = New ComboBox()
         LibTuboDataGridView = New DataGridView()
+        Label6 = New Label()
+        Label7 = New Label()
+        Label8 = New Label()
+        AreaEstTextBox = New TextBox()
+        AreaIntTextBox = New TextBox()
+        SpessoreTextBox = New TextBox()
         TuboToolStrip.SuspendLayout()
         NotificaTuboStatusStrip.SuspendLayout()
         CType(LibTuboDataGridView, ComponentModel.ISupportInitialize).BeginInit()
@@ -70,9 +76,9 @@ Partial Class FormTubo
         ' 
         NotificaTuboLabel.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
         NotificaTuboLabel.BorderStyle = BorderStyle.Fixed3D
-        NotificaTuboLabel.Location = New Point(12, 370)
+        NotificaTuboLabel.Location = New Point(12, 431)
         NotificaTuboLabel.Name = "NotificaTuboLabel"
-        NotificaTuboLabel.Size = New Size(590, 56)
+        NotificaTuboLabel.Size = New Size(590, 57)
         NotificaTuboLabel.TabIndex = 2
         NotificaTuboLabel.Text = "Label1"
         ' 
@@ -284,7 +290,7 @@ Partial Class FormTubo
         ' NotificaTuboStatusStrip
         ' 
         NotificaTuboStatusStrip.Items.AddRange(New ToolStripItem() {NotificaTuboToolStripStatusLabel})
-        NotificaTuboStatusStrip.Location = New Point(0, 426)
+        NotificaTuboStatusStrip.Location = New Point(0, 488)
         NotificaTuboStatusStrip.Name = "NotificaTuboStatusStrip"
         NotificaTuboStatusStrip.Size = New Size(614, 22)
         NotificaTuboStatusStrip.TabIndex = 6
@@ -336,7 +342,7 @@ Partial Class FormTubo
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(12, 104)
+        Label5.Location = New Point(12, 158)
         Label5.Name = "Label5"
         Label5.Size = New Size(39, 15)
         Label5.TabIndex = 11
@@ -366,7 +372,7 @@ Partial Class FormTubo
         ' NoteTuboTextBox
         ' 
         NoteTuboTextBox.Anchor = AnchorStyles.Top Or AnchorStyles.Left Or AnchorStyles.Right
-        NoteTuboTextBox.Location = New Point(12, 122)
+        NoteTuboTextBox.Location = New Point(12, 176)
         NoteTuboTextBox.Multiline = True
         NoteTuboTextBox.Name = "NoteTuboTextBox"
         NoteTuboTextBox.Size = New Size(587, 79)
@@ -385,16 +391,74 @@ Partial Class FormTubo
         ' 
         LibTuboDataGridView.Anchor = AnchorStyles.Top Or AnchorStyles.Left Or AnchorStyles.Right
         LibTuboDataGridView.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        LibTuboDataGridView.Location = New Point(12, 210)
+        LibTuboDataGridView.Location = New Point(12, 270)
         LibTuboDataGridView.Name = "LibTuboDataGridView"
         LibTuboDataGridView.Size = New Size(587, 150)
         LibTuboDataGridView.TabIndex = 18
+        ' 
+        ' Label6
+        ' 
+        Label6.AutoSize = True
+        Label6.Location = New Point(14, 94)
+        Label6.Name = "Label6"
+        Label6.Size = New Size(92, 15)
+        Label6.TabIndex = 19
+        Label6.Text = "Area Est. (mm²):"
+        ' 
+        ' Label7
+        ' 
+        Label7.AutoSize = True
+        Label7.Location = New Point(148, 94)
+        Label7.Name = "Label7"
+        Label7.Size = New Size(91, 15)
+        Label7.TabIndex = 20
+        Label7.Text = "Area Int. (mm²):"
+        ' 
+        ' Label8
+        ' 
+        Label8.AutoSize = True
+        Label8.Location = New Point(348, 94)
+        Label8.Name = "Label8"
+        Label8.Size = New Size(83, 15)
+        Label8.TabIndex = 21
+        Label8.Text = "pessore (mm):"
+        ' 
+        ' AreaEstTextBox
+        ' 
+        AreaEstTextBox.Location = New Point(14, 112)
+        AreaEstTextBox.Name = "AreaEstTextBox"
+        AreaEstTextBox.ReadOnly = True
+        AreaEstTextBox.Size = New Size(116, 23)
+        AreaEstTextBox.TabIndex = 22
+        AreaEstTextBox.TextAlign = HorizontalAlignment.Right
+        ' 
+        ' AreaIntTextBox
+        ' 
+        AreaIntTextBox.Location = New Point(148, 112)
+        AreaIntTextBox.Name = "AreaIntTextBox"
+        AreaIntTextBox.Size = New Size(116, 23)
+        AreaIntTextBox.TabIndex = 23
+        AreaIntTextBox.TextAlign = HorizontalAlignment.Right
+        ' 
+        ' SpessoreTextBox
+        ' 
+        SpessoreTextBox.Location = New Point(348, 112)
+        SpessoreTextBox.Name = "SpessoreTextBox"
+        SpessoreTextBox.Size = New Size(116, 23)
+        SpessoreTextBox.TabIndex = 24
+        SpessoreTextBox.TextAlign = HorizontalAlignment.Right
         ' 
         ' FormTubo
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(614, 448)
+        ClientSize = New Size(614, 510)
+        Controls.Add(SpessoreTextBox)
+        Controls.Add(AreaIntTextBox)
+        Controls.Add(AreaEstTextBox)
+        Controls.Add(Label8)
+        Controls.Add(Label7)
+        Controls.Add(Label6)
         Controls.Add(LibTuboDataGridView)
         Controls.Add(TipoTuboComboBox)
         Controls.Add(NoteTuboTextBox)
@@ -462,4 +526,10 @@ Partial Class FormTubo
     Friend WithEvents StampaTuboToolStripButton As ToolStripDropDownButton
     Friend WithEvents StampaReportDaSelezioneToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents StampaReportElemntiToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents Label6 As Label
+    Friend WithEvents Label7 As Label
+    Friend WithEvents Label8 As Label
+    Friend WithEvents AreaEstTextBox As TextBox
+    Friend WithEvents AreaIntTextBox As TextBox
+    Friend WithEvents SpessoreTextBox As TextBox
 End Class
