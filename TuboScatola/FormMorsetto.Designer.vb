@@ -32,8 +32,8 @@ Partial Class FormMorsetto
         ToolStripSeparator1 = New ToolStripSeparator()
         NuovoMorsettoToolStripButton = New ToolStripButton()
         SalvaMorsettoToolStripButton = New ToolStripButton()
-        EliminaMorsettoToolStripButton = New ToolStripButton()
         ModificaMorsettoToolStripButton = New ToolStripButton()
+        EliminaMorsettoToolStripButton = New ToolStripButton()
         ToolStripSeparator2 = New ToolStripSeparator()
         RicercaMorsettoToolStripButton = New ToolStripButton()
         AnnullaRicercaMorsettoToolStripButton = New ToolStripButton()
@@ -140,15 +140,6 @@ Partial Class FormMorsetto
         SalvaMorsettoToolStripButton.Size = New Size(23, 22)
         SalvaMorsettoToolStripButton.Text = "ToolStripButton6"
         ' 
-        ' EliminaMorsettoToolStripButton
-        ' 
-        EliminaMorsettoToolStripButton.DisplayStyle = ToolStripItemDisplayStyle.Image
-        EliminaMorsettoToolStripButton.Image = CType(resources.GetObject("EliminaMorsettoToolStripButton.Image"), Image)
-        EliminaMorsettoToolStripButton.ImageTransparentColor = Color.Magenta
-        EliminaMorsettoToolStripButton.Name = "EliminaMorsettoToolStripButton"
-        EliminaMorsettoToolStripButton.Size = New Size(23, 22)
-        EliminaMorsettoToolStripButton.Text = "ToolStripButton7"
-        ' 
         ' ModificaMorsettoToolStripButton
         ' 
         ModificaMorsettoToolStripButton.DisplayStyle = ToolStripItemDisplayStyle.Image
@@ -157,6 +148,15 @@ Partial Class FormMorsetto
         ModificaMorsettoToolStripButton.Name = "ModificaMorsettoToolStripButton"
         ModificaMorsettoToolStripButton.Size = New Size(23, 22)
         ModificaMorsettoToolStripButton.Text = "ToolStripButton8"
+        ' 
+        ' EliminaMorsettoToolStripButton
+        ' 
+        EliminaMorsettoToolStripButton.DisplayStyle = ToolStripItemDisplayStyle.Image
+        EliminaMorsettoToolStripButton.Image = CType(resources.GetObject("EliminaMorsettoToolStripButton.Image"), Image)
+        EliminaMorsettoToolStripButton.ImageTransparentColor = Color.Magenta
+        EliminaMorsettoToolStripButton.Name = "EliminaMorsettoToolStripButton"
+        EliminaMorsettoToolStripButton.Size = New Size(23, 22)
+        EliminaMorsettoToolStripButton.Text = "ToolStripButton7"
         ' 
         ' ToolStripSeparator2
         ' 
@@ -382,7 +382,10 @@ Partial Class FormMorsetto
         Controls.Add(NotificaMorsettoStatusStrip)
         Controls.Add(NotificaTuboLabel)
         Controls.Add(MorsettoToolStrip)
+        FormBorderStyle = FormBorderStyle.FixedSingle
         Icon = CType(resources.GetObject("$this.Icon"), Icon)
+        MaximizeBox = False
+        MinimizeBox = False
         Name = "FormMorsetto"
         StartPosition = FormStartPosition.CenterScreen
         Text = "Morsetto"

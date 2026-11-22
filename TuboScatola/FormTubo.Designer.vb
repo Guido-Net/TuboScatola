@@ -473,6 +473,7 @@ Partial Class FormTubo
         Controls.Add(NotificaTuboStatusStrip)
         Controls.Add(TuboToolStrip)
         Controls.Add(NotificaTuboLabel)
+        FormBorderStyle = FormBorderStyle.FixedSingle
         Icon = CType(resources.GetObject("$this.Icon"), Icon)
         MaximizeBox = False
         MinimizeBox = False

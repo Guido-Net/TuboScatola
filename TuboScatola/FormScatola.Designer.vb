@@ -742,6 +742,7 @@ Partial Class FormScatola
         Controls.Add(NotificaScatolaStatusStrip)
         Controls.Add(ScatolaToolStrip)
         Controls.Add(NotificaScatolaLabel)
+        FormBorderStyle = FormBorderStyle.FixedSingle
         Icon = CType(resources.GetObject("$this.Icon"), Icon)
         MaximizeBox = False
         MinimizeBox = False

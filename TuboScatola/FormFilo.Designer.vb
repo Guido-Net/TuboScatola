@@ -38,6 +38,9 @@ Partial Class FormFilo
         ToolStripSeparator2 = New ToolStripSeparator()
         ToolStripButton9 = New ToolStripButton()
         ToolStripButton10 = New ToolStripButton()
+        ToolStripButton11 = New ToolStripDropDownButton()
+        StampaReportDaSelezioneToolStripMenuItem = New ToolStripMenuItem()
+        StampaReportElemntiToolStripMenuItem = New ToolStripMenuItem()
         ToolStripSeparator3 = New ToolStripSeparator()
         ToolStripButton12 = New ToolStripButton()
         ToolStripButton13 = New ToolStripButton()
@@ -64,9 +67,6 @@ Partial Class FormFilo
         Label8 = New Label()
         NoteColoreFiloTextBox = New TextBox()
         LibFiloDataGridView = New DataGridView()
-        ToolStripButton11 = New ToolStripDropDownButton()
-        StampaReportDaSelezioneToolStripMenuItem = New ToolStripMenuItem()
-        StampaReportElemntiToolStripMenuItem = New ToolStripMenuItem()
         FiloToolStrip.SuspendLayout()
         NotificaFiloStatusStrip.SuspendLayout()
         CType(LibFiloDataGridView, ComponentModel.ISupportInitialize).BeginInit()
@@ -198,6 +198,28 @@ Partial Class FormFilo
         ToolStripButton10.Name = "ToolStripButton10"
         ToolStripButton10.Size = New Size(23, 22)
         ToolStripButton10.Text = "ToolStripButton10"
+        ' 
+        ' ToolStripButton11
+        ' 
+        ToolStripButton11.DisplayStyle = ToolStripItemDisplayStyle.Image
+        ToolStripButton11.DropDownItems.AddRange(New ToolStripItem() {StampaReportDaSelezioneToolStripMenuItem, StampaReportElemntiToolStripMenuItem})
+        ToolStripButton11.Image = CType(resources.GetObject("ToolStripButton11.Image"), Image)
+        ToolStripButton11.ImageTransparentColor = Color.Magenta
+        ToolStripButton11.Name = "ToolStripButton11"
+        ToolStripButton11.Size = New Size(29, 22)
+        ToolStripButton11.Text = "ToolStripButton11"
+        ' 
+        ' StampaReportDaSelezioneToolStripMenuItem
+        ' 
+        StampaReportDaSelezioneToolStripMenuItem.Name = "StampaReportDaSelezioneToolStripMenuItem"
+        StampaReportDaSelezioneToolStripMenuItem.Size = New Size(219, 22)
+        StampaReportDaSelezioneToolStripMenuItem.Text = "Stampa Report da selezione"
+        ' 
+        ' StampaReportElemntiToolStripMenuItem
+        ' 
+        StampaReportElemntiToolStripMenuItem.Name = "StampaReportElemntiToolStripMenuItem"
+        StampaReportElemntiToolStripMenuItem.Size = New Size(219, 22)
+        StampaReportElemntiToolStripMenuItem.Text = "Stampa Report elemnti"
         ' 
         ' ToolStripSeparator3
         ' 
@@ -420,28 +442,6 @@ Partial Class FormFilo
         LibFiloDataGridView.Size = New Size(776, 167)
         LibFiloDataGridView.TabIndex = 19
         ' 
-        ' ToolStripButton11
-        ' 
-        ToolStripButton11.DisplayStyle = ToolStripItemDisplayStyle.Image
-        ToolStripButton11.DropDownItems.AddRange(New ToolStripItem() {StampaReportDaSelezioneToolStripMenuItem, StampaReportElemntiToolStripMenuItem})
-        ToolStripButton11.Image = CType(resources.GetObject("ToolStripButton11.Image"), Image)
-        ToolStripButton11.ImageTransparentColor = Color.Magenta
-        ToolStripButton11.Name = "ToolStripButton11"
-        ToolStripButton11.Size = New Size(29, 22)
-        ToolStripButton11.Text = "ToolStripButton11"
-        ' 
-        ' StampaReportDaSelezioneToolStripMenuItem
-        ' 
-        StampaReportDaSelezioneToolStripMenuItem.Name = "StampaReportDaSelezioneToolStripMenuItem"
-        StampaReportDaSelezioneToolStripMenuItem.Size = New Size(219, 22)
-        StampaReportDaSelezioneToolStripMenuItem.Text = "Stampa Report da selezione"
-        ' 
-        ' StampaReportElemntiToolStripMenuItem
-        ' 
-        StampaReportElemntiToolStripMenuItem.Name = "StampaReportElemntiToolStripMenuItem"
-        StampaReportElemntiToolStripMenuItem.Size = New Size(219, 22)
-        StampaReportElemntiToolStripMenuItem.Text = "Stampa Report elemnti"
-        ' 
         ' FormFilo
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
@@ -467,6 +467,7 @@ Partial Class FormFilo
         Controls.Add(NotificaFiloStatusStrip)
         Controls.Add(FiloToolStrip)
         Controls.Add(NotificaFiliLabel)
+        FormBorderStyle = FormBorderStyle.FixedSingle
         Icon = CType(resources.GetObject("$this.Icon"), Icon)
         MaximizeBox = False
         MinimizeBox = False
