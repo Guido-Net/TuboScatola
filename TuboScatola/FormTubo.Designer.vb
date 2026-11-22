@@ -419,9 +419,9 @@ Partial Class FormTubo
         Label8.AutoSize = True
         Label8.Location = New Point(348, 94)
         Label8.Name = "Label8"
-        Label8.Size = New Size(83, 15)
+        Label8.Size = New Size(89, 15)
         Label8.TabIndex = 21
-        Label8.Text = "pessore (mm):"
+        Label8.Text = "Spessore (mm):"
         ' 
         ' AreaEstTextBox
         ' 
