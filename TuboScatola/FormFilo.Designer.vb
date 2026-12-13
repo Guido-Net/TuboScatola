@@ -27,24 +27,24 @@ Partial Class FormFilo
         FiloToolStrip = New ToolStrip()
         InizioFiloToolStripButton = New ToolStripButton()
         IndietroFiloToolStripButton = New ToolStripButton()
-        ToolStripLabel1 = New ToolStripLabel()
+        NavigazioneFiloToolStripLabel = New ToolStripLabel()
         AvantiFiloToolStripButton = New ToolStripButton()
         FineFiloToolStripButton = New ToolStripButton()
         ToolStripSeparator1 = New ToolStripSeparator()
-        ToolStripButton5 = New ToolStripButton()
-        ToolStripButton6 = New ToolStripButton()
-        ToolStripButton8 = New ToolStripButton()
-        ToolStripButton7 = New ToolStripButton()
+        NuovoFiloToolStripButton = New ToolStripButton()
+        SalvaFiloToolStripButton = New ToolStripButton()
+        ModificaFiloToolStripButton = New ToolStripButton()
+        EliminaFiloToolStripButton = New ToolStripButton()
         ToolStripSeparator2 = New ToolStripSeparator()
-        ToolStripButton9 = New ToolStripButton()
-        ToolStripButton10 = New ToolStripButton()
+        RicercaFiloToolStripButton = New ToolStripButton()
+        AnnullaRicercaFiloToolStripButton = New ToolStripButton()
         ToolStripButton11 = New ToolStripDropDownButton()
         StampaReportDaSelezioneToolStripMenuItem = New ToolStripMenuItem()
         StampaReportElemntiToolStripMenuItem = New ToolStripMenuItem()
         ToolStripSeparator3 = New ToolStripSeparator()
-        ToolStripButton12 = New ToolStripButton()
-        ToolStripButton13 = New ToolStripButton()
-        ToolStripButton14 = New ToolStripButton()
+        EsportaDBFiloToolStripButton = New ToolStripButton()
+        ImportaDBFiloToolStripButton = New ToolStripButton()
+        EliminaDBFiloToolStripButton = New ToolStripButton()
         ToolStripSeparator4 = New ToolStripSeparator()
         ToolStripButton15 = New ToolStripButton()
         ToolStripButton16 = New ToolStripButton()
@@ -86,7 +86,7 @@ Partial Class FormFilo
         ' 
         FiloToolStrip.BackColor = SystemColors.ControlDark
         FiloToolStrip.GripStyle = ToolStripGripStyle.Hidden
-        FiloToolStrip.Items.AddRange(New ToolStripItem() {InizioFiloToolStripButton, IndietroFiloToolStripButton, ToolStripLabel1, AvantiFiloToolStripButton, FineFiloToolStripButton, ToolStripSeparator1, ToolStripButton5, ToolStripButton6, ToolStripButton8, ToolStripButton7, ToolStripSeparator2, ToolStripButton9, ToolStripButton10, ToolStripButton11, ToolStripSeparator3, ToolStripButton12, ToolStripButton13, ToolStripButton14, ToolStripSeparator4, ToolStripButton15, ToolStripButton16})
+        FiloToolStrip.Items.AddRange(New ToolStripItem() {InizioFiloToolStripButton, IndietroFiloToolStripButton, NavigazioneFiloToolStripLabel, AvantiFiloToolStripButton, FineFiloToolStripButton, ToolStripSeparator1, NuovoFiloToolStripButton, SalvaFiloToolStripButton, ModificaFiloToolStripButton, EliminaFiloToolStripButton, ToolStripSeparator2, RicercaFiloToolStripButton, AnnullaRicercaFiloToolStripButton, ToolStripButton11, ToolStripSeparator3, EsportaDBFiloToolStripButton, ImportaDBFiloToolStripButton, EliminaDBFiloToolStripButton, ToolStripSeparator4, ToolStripButton15, ToolStripButton16})
         FiloToolStrip.Location = New Point(0, 0)
         FiloToolStrip.Name = "FiloToolStrip"
         FiloToolStrip.Size = New Size(800, 25)
@@ -111,11 +111,11 @@ Partial Class FormFilo
         IndietroFiloToolStripButton.Size = New Size(23, 22)
         IndietroFiloToolStripButton.Text = "ToolStripButton2"
         ' 
-        ' ToolStripLabel1
+        ' NavigazioneFiloToolStripLabel
         ' 
-        ToolStripLabel1.Name = "ToolStripLabel1"
-        ToolStripLabel1.Size = New Size(82, 22)
-        ToolStripLabel1.Text = "-Navigazione-"
+        NavigazioneFiloToolStripLabel.Name = "NavigazioneFiloToolStripLabel"
+        NavigazioneFiloToolStripLabel.Size = New Size(12, 22)
+        NavigazioneFiloToolStripLabel.Text = "/"
         ' 
         ' AvantiFiloToolStripButton
         ' 
@@ -140,64 +140,64 @@ Partial Class FormFilo
         ToolStripSeparator1.Name = "ToolStripSeparator1"
         ToolStripSeparator1.Size = New Size(6, 25)
         ' 
-        ' ToolStripButton5
+        ' NuovoFiloToolStripButton
         ' 
-        ToolStripButton5.DisplayStyle = ToolStripItemDisplayStyle.Image
-        ToolStripButton5.Image = CType(resources.GetObject("ToolStripButton5.Image"), Image)
-        ToolStripButton5.ImageTransparentColor = Color.Magenta
-        ToolStripButton5.Name = "ToolStripButton5"
-        ToolStripButton5.Size = New Size(23, 22)
-        ToolStripButton5.Text = "ToolStripButton5"
+        NuovoFiloToolStripButton.DisplayStyle = ToolStripItemDisplayStyle.Image
+        NuovoFiloToolStripButton.Image = CType(resources.GetObject("NuovoFiloToolStripButton.Image"), Image)
+        NuovoFiloToolStripButton.ImageTransparentColor = Color.Magenta
+        NuovoFiloToolStripButton.Name = "NuovoFiloToolStripButton"
+        NuovoFiloToolStripButton.Size = New Size(23, 22)
+        NuovoFiloToolStripButton.Text = "ToolStripButton5"
         ' 
-        ' ToolStripButton6
+        ' SalvaFiloToolStripButton
         ' 
-        ToolStripButton6.DisplayStyle = ToolStripItemDisplayStyle.Image
-        ToolStripButton6.Image = CType(resources.GetObject("ToolStripButton6.Image"), Image)
-        ToolStripButton6.ImageTransparentColor = Color.Magenta
-        ToolStripButton6.Name = "ToolStripButton6"
-        ToolStripButton6.Size = New Size(23, 22)
-        ToolStripButton6.Text = "ToolStripButton6"
+        SalvaFiloToolStripButton.DisplayStyle = ToolStripItemDisplayStyle.Image
+        SalvaFiloToolStripButton.Image = CType(resources.GetObject("SalvaFiloToolStripButton.Image"), Image)
+        SalvaFiloToolStripButton.ImageTransparentColor = Color.Magenta
+        SalvaFiloToolStripButton.Name = "SalvaFiloToolStripButton"
+        SalvaFiloToolStripButton.Size = New Size(23, 22)
+        SalvaFiloToolStripButton.Text = "ToolStripButton6"
         ' 
-        ' ToolStripButton8
+        ' ModificaFiloToolStripButton
         ' 
-        ToolStripButton8.DisplayStyle = ToolStripItemDisplayStyle.Image
-        ToolStripButton8.Image = CType(resources.GetObject("ToolStripButton8.Image"), Image)
-        ToolStripButton8.ImageTransparentColor = Color.Magenta
-        ToolStripButton8.Name = "ToolStripButton8"
-        ToolStripButton8.Size = New Size(23, 22)
-        ToolStripButton8.Text = "ToolStripButton8"
+        ModificaFiloToolStripButton.DisplayStyle = ToolStripItemDisplayStyle.Image
+        ModificaFiloToolStripButton.Image = CType(resources.GetObject("ModificaFiloToolStripButton.Image"), Image)
+        ModificaFiloToolStripButton.ImageTransparentColor = Color.Magenta
+        ModificaFiloToolStripButton.Name = "ModificaFiloToolStripButton"
+        ModificaFiloToolStripButton.Size = New Size(23, 22)
+        ModificaFiloToolStripButton.Text = "ToolStripButton8"
         ' 
-        ' ToolStripButton7
+        ' EliminaFiloToolStripButton
         ' 
-        ToolStripButton7.DisplayStyle = ToolStripItemDisplayStyle.Image
-        ToolStripButton7.Image = CType(resources.GetObject("ToolStripButton7.Image"), Image)
-        ToolStripButton7.ImageTransparentColor = Color.Magenta
-        ToolStripButton7.Name = "ToolStripButton7"
-        ToolStripButton7.Size = New Size(23, 22)
-        ToolStripButton7.Text = "ToolStripButton7"
+        EliminaFiloToolStripButton.DisplayStyle = ToolStripItemDisplayStyle.Image
+        EliminaFiloToolStripButton.Image = CType(resources.GetObject("EliminaFiloToolStripButton.Image"), Image)
+        EliminaFiloToolStripButton.ImageTransparentColor = Color.Magenta
+        EliminaFiloToolStripButton.Name = "EliminaFiloToolStripButton"
+        EliminaFiloToolStripButton.Size = New Size(23, 22)
+        EliminaFiloToolStripButton.Text = "ToolStripButton7"
         ' 
         ' ToolStripSeparator2
         ' 
         ToolStripSeparator2.Name = "ToolStripSeparator2"
         ToolStripSeparator2.Size = New Size(6, 25)
         ' 
-        ' ToolStripButton9
+        ' RicercaFiloToolStripButton
         ' 
-        ToolStripButton9.DisplayStyle = ToolStripItemDisplayStyle.Image
-        ToolStripButton9.Image = CType(resources.GetObject("ToolStripButton9.Image"), Image)
-        ToolStripButton9.ImageTransparentColor = Color.Magenta
-        ToolStripButton9.Name = "ToolStripButton9"
-        ToolStripButton9.Size = New Size(23, 22)
-        ToolStripButton9.Text = "ToolStripButton9"
+        RicercaFiloToolStripButton.DisplayStyle = ToolStripItemDisplayStyle.Image
+        RicercaFiloToolStripButton.Image = CType(resources.GetObject("RicercaFiloToolStripButton.Image"), Image)
+        RicercaFiloToolStripButton.ImageTransparentColor = Color.Magenta
+        RicercaFiloToolStripButton.Name = "RicercaFiloToolStripButton"
+        RicercaFiloToolStripButton.Size = New Size(23, 22)
+        RicercaFiloToolStripButton.Text = "ToolStripButton9"
         ' 
-        ' ToolStripButton10
+        ' AnnullaRicercaFiloToolStripButton
         ' 
-        ToolStripButton10.DisplayStyle = ToolStripItemDisplayStyle.Image
-        ToolStripButton10.Image = CType(resources.GetObject("ToolStripButton10.Image"), Image)
-        ToolStripButton10.ImageTransparentColor = Color.Magenta
-        ToolStripButton10.Name = "ToolStripButton10"
-        ToolStripButton10.Size = New Size(23, 22)
-        ToolStripButton10.Text = "ToolStripButton10"
+        AnnullaRicercaFiloToolStripButton.DisplayStyle = ToolStripItemDisplayStyle.Image
+        AnnullaRicercaFiloToolStripButton.Image = CType(resources.GetObject("AnnullaRicercaFiloToolStripButton.Image"), Image)
+        AnnullaRicercaFiloToolStripButton.ImageTransparentColor = Color.Magenta
+        AnnullaRicercaFiloToolStripButton.Name = "AnnullaRicercaFiloToolStripButton"
+        AnnullaRicercaFiloToolStripButton.Size = New Size(23, 22)
+        AnnullaRicercaFiloToolStripButton.Text = "ToolStripButton10"
         ' 
         ' ToolStripButton11
         ' 
@@ -226,32 +226,32 @@ Partial Class FormFilo
         ToolStripSeparator3.Name = "ToolStripSeparator3"
         ToolStripSeparator3.Size = New Size(6, 25)
         ' 
-        ' ToolStripButton12
+        ' EsportaDBFiloToolStripButton
         ' 
-        ToolStripButton12.DisplayStyle = ToolStripItemDisplayStyle.Image
-        ToolStripButton12.Image = CType(resources.GetObject("ToolStripButton12.Image"), Image)
-        ToolStripButton12.ImageTransparentColor = Color.Magenta
-        ToolStripButton12.Name = "ToolStripButton12"
-        ToolStripButton12.Size = New Size(23, 22)
-        ToolStripButton12.Text = "ToolStripButton12"
+        EsportaDBFiloToolStripButton.DisplayStyle = ToolStripItemDisplayStyle.Image
+        EsportaDBFiloToolStripButton.Image = CType(resources.GetObject("EsportaDBFiloToolStripButton.Image"), Image)
+        EsportaDBFiloToolStripButton.ImageTransparentColor = Color.Magenta
+        EsportaDBFiloToolStripButton.Name = "EsportaDBFiloToolStripButton"
+        EsportaDBFiloToolStripButton.Size = New Size(23, 22)
+        EsportaDBFiloToolStripButton.Text = "ToolStripButton12"
         ' 
-        ' ToolStripButton13
+        ' ImportaDBFiloToolStripButton
         ' 
-        ToolStripButton13.DisplayStyle = ToolStripItemDisplayStyle.Image
-        ToolStripButton13.Image = CType(resources.GetObject("ToolStripButton13.Image"), Image)
-        ToolStripButton13.ImageTransparentColor = Color.Magenta
-        ToolStripButton13.Name = "ToolStripButton13"
-        ToolStripButton13.Size = New Size(23, 22)
-        ToolStripButton13.Text = "ToolStripButton13"
+        ImportaDBFiloToolStripButton.DisplayStyle = ToolStripItemDisplayStyle.Image
+        ImportaDBFiloToolStripButton.Image = CType(resources.GetObject("ImportaDBFiloToolStripButton.Image"), Image)
+        ImportaDBFiloToolStripButton.ImageTransparentColor = Color.Magenta
+        ImportaDBFiloToolStripButton.Name = "ImportaDBFiloToolStripButton"
+        ImportaDBFiloToolStripButton.Size = New Size(23, 22)
+        ImportaDBFiloToolStripButton.Text = "ToolStripButton13"
         ' 
-        ' ToolStripButton14
+        ' EliminaDBFiloToolStripButton
         ' 
-        ToolStripButton14.DisplayStyle = ToolStripItemDisplayStyle.Image
-        ToolStripButton14.Image = CType(resources.GetObject("ToolStripButton14.Image"), Image)
-        ToolStripButton14.ImageTransparentColor = Color.Magenta
-        ToolStripButton14.Name = "ToolStripButton14"
-        ToolStripButton14.Size = New Size(23, 22)
-        ToolStripButton14.Text = "ToolStripButton14"
+        EliminaDBFiloToolStripButton.DisplayStyle = ToolStripItemDisplayStyle.Image
+        EliminaDBFiloToolStripButton.Image = CType(resources.GetObject("EliminaDBFiloToolStripButton.Image"), Image)
+        EliminaDBFiloToolStripButton.ImageTransparentColor = Color.Magenta
+        EliminaDBFiloToolStripButton.Name = "EliminaDBFiloToolStripButton"
+        EliminaDBFiloToolStripButton.Size = New Size(23, 22)
+        EliminaDBFiloToolStripButton.Text = "ToolStripButton14"
         ' 
         ' ToolStripSeparator4
         ' 
@@ -377,7 +377,7 @@ Partial Class FormFilo
         LunghezzaFiloTextBox.Name = "LunghezzaFiloTextBox"
         LunghezzaFiloTextBox.Size = New Size(100, 23)
         LunghezzaFiloTextBox.TabIndex = 4
-        LunghezzaFiloTextBox.Text = "LunghezzaFiloTextBox"
+        LunghezzaFiloTextBox.Text = "10"
         LunghezzaFiloTextBox.TextAlign = HorizontalAlignment.Center
         ' 
         ' SupEstFiloLabel
@@ -501,21 +501,21 @@ Partial Class FormFilo
     Friend WithEvents Label6 As Label
     Friend WithEvents InizioFiloToolStripButton As ToolStripButton
     Friend WithEvents IndietroFiloToolStripButton As ToolStripButton
-    Friend WithEvents ToolStripLabel1 As ToolStripLabel
+    Friend WithEvents NavigazioneFiloToolStripLabel As ToolStripLabel
     Friend WithEvents AvantiFiloToolStripButton As ToolStripButton
     Friend WithEvents FineFiloToolStripButton As ToolStripButton
     Friend WithEvents ToolStripSeparator1 As ToolStripSeparator
-    Friend WithEvents ToolStripButton5 As ToolStripButton
-    Friend WithEvents ToolStripButton6 As ToolStripButton
-    Friend WithEvents ToolStripButton7 As ToolStripButton
-    Friend WithEvents ToolStripButton8 As ToolStripButton
+    Friend WithEvents NuovoFiloToolStripButton As ToolStripButton
+    Friend WithEvents SalvaFiloToolStripButton As ToolStripButton
+    Friend WithEvents EliminaFiloToolStripButton As ToolStripButton
+    Friend WithEvents ModificaFiloToolStripButton As ToolStripButton
     Friend WithEvents ToolStripSeparator2 As ToolStripSeparator
-    Friend WithEvents ToolStripButton9 As ToolStripButton
-    Friend WithEvents ToolStripButton10 As ToolStripButton
+    Friend WithEvents RicercaFiloToolStripButton As ToolStripButton
+    Friend WithEvents AnnullaRicercaFiloToolStripButton As ToolStripButton
     Friend WithEvents ToolStripSeparator3 As ToolStripSeparator
-    Friend WithEvents ToolStripButton12 As ToolStripButton
-    Friend WithEvents ToolStripButton13 As ToolStripButton
-    Friend WithEvents ToolStripButton14 As ToolStripButton
+    Friend WithEvents EsportaDBFiloToolStripButton As ToolStripButton
+    Friend WithEvents ImportaDBFiloToolStripButton As ToolStripButton
+    Friend WithEvents EliminaDBFiloToolStripButton As ToolStripButton
     Friend WithEvents ToolStripSeparator4 As ToolStripSeparator
     Friend WithEvents ToolStripButton15 As ToolStripButton
     Friend WithEvents ToolStripButton16 As ToolStripButton
