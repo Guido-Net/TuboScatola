@@ -80,7 +80,6 @@ Partial Class FormFilo
         NotificaFiliLabel.Name = "NotificaFiliLabel"
         NotificaFiliLabel.Size = New Size(776, 45)
         NotificaFiliLabel.TabIndex = 0
-        NotificaFiliLabel.Text = "NotificaFiloLabel"
         ' 
         ' FiloToolStrip
         ' 
@@ -289,8 +288,8 @@ Partial Class FormFilo
         ' NotificaFiloToolStripStatusLabel
         ' 
         NotificaFiloToolStripStatusLabel.Name = "NotificaFiloToolStripStatusLabel"
-        NotificaFiloToolStripStatusLabel.Size = New Size(175, 17)
-        NotificaFiloToolStripStatusLabel.Text = "NotificaFiloToolStripStatusLabel"
+        NotificaFiloToolStripStatusLabel.Size = New Size(12, 17)
+        NotificaFiloToolStripStatusLabel.Text = "-"
         ' 
         ' NoteFiloTextBox
         ' 
@@ -300,7 +299,6 @@ Partial Class FormFilo
         NoteFiloTextBox.ScrollBars = ScrollBars.Vertical
         NoteFiloTextBox.Size = New Size(775, 66)
         NoteFiloTextBox.TabIndex = 6
-        NoteFiloTextBox.Text = "NoteFiloTextBox"
         ' 
         ' Label1
         ' 
@@ -317,7 +315,6 @@ Partial Class FormFilo
         SezioneFiloTextBox.Name = "SezioneFiloTextBox"
         SezioneFiloTextBox.Size = New Size(93, 23)
         SezioneFiloTextBox.TabIndex = 2
-        SezioneFiloTextBox.Text = "SezioneFiloTextBox"
         ' 
         ' Label2
         ' 
@@ -343,7 +340,6 @@ Partial Class FormFilo
         TipofiloTextBox.Name = "TipofiloTextBox"
         TipofiloTextBox.Size = New Size(143, 23)
         TipofiloTextBox.TabIndex = 1
-        TipofiloTextBox.Text = "TipofiloTextBox"
         ' 
         ' Label4
         ' 
@@ -360,7 +356,6 @@ Partial Class FormFilo
         DiametroEsternoFiloTextBox.Name = "DiametroEsternoFiloTextBox"
         DiametroEsternoFiloTextBox.Size = New Size(137, 23)
         DiametroEsternoFiloTextBox.TabIndex = 3
-        DiametroEsternoFiloTextBox.Text = "DiametroEsternoFiloTextBox"
         ' 
         ' Label5
         ' 
@@ -377,7 +372,7 @@ Partial Class FormFilo
         LunghezzaFiloTextBox.Name = "LunghezzaFiloTextBox"
         LunghezzaFiloTextBox.Size = New Size(100, 23)
         LunghezzaFiloTextBox.TabIndex = 4
-        LunghezzaFiloTextBox.Text = "10"
+        LunghezzaFiloTextBox.Text = "100"
         LunghezzaFiloTextBox.TextAlign = HorizontalAlignment.Center
         ' 
         ' SupEstFiloLabel
@@ -388,16 +383,15 @@ Partial Class FormFilo
         SupEstFiloLabel.Name = "SupEstFiloLabel"
         SupEstFiloLabel.Size = New Size(143, 23)
         SupEstFiloLabel.TabIndex = 5
-        SupEstFiloLabel.Text = "SupEstFiloLabel"
         ' 
         ' Label6
         ' 
         Label6.AutoSize = True
         Label6.Location = New Point(458, 35)
         Label6.Name = "Label6"
-        Label6.Size = New Size(97, 15)
+        Label6.Size = New Size(102, 15)
         Label6.TabIndex = 14
-        Label6.Text = "Lunghezza (cm) :"
+        Label6.Text = "Lunghezza (mm) :"
         ' 
         ' Label7
         ' 
@@ -414,7 +408,6 @@ Partial Class FormFilo
         ColoreFiloTextBox.Name = "ColoreFiloTextBox"
         ColoreFiloTextBox.Size = New Size(100, 23)
         ColoreFiloTextBox.TabIndex = 15
-        ColoreFiloTextBox.Text = "ColoreFiloTextBox"
         ' 
         ' Label8
         ' 
@@ -432,7 +425,6 @@ Partial Class FormFilo
         NoteColoreFiloTextBox.ScrollBars = ScrollBars.Vertical
         NoteColoreFiloTextBox.Size = New Size(349, 23)
         NoteColoreFiloTextBox.TabIndex = 18
-        NoteColoreFiloTextBox.Text = "NoteColoreFiloTextBox"
         ' 
         ' LibFiloDataGridView
         ' 
