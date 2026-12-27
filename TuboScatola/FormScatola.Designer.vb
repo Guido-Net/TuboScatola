@@ -103,7 +103,6 @@ Partial Class FormScatola
         NotificaScatolaLabel.Name = "NotificaScatolaLabel"
         NotificaScatolaLabel.Size = New Size(802, 58)
         NotificaScatolaLabel.TabIndex = 1
-        NotificaScatolaLabel.Text = "Label1"
         ' 
         ' ScatolaToolStrip
         ' 
@@ -241,20 +240,19 @@ Partial Class FormScatola
         StampaScatolaToolStripButton.ImageTransparentColor = Color.Magenta
         StampaScatolaToolStripButton.Name = "StampaScatolaToolStripButton"
         StampaScatolaToolStripButton.Size = New Size(29, 22)
-        StampaScatolaToolStripButton.Text = "Report"
         ' 
         ' StampaDaSelezioneToolStripMenuItem
         ' 
         StampaDaSelezioneToolStripMenuItem.Name = "StampaDaSelezioneToolStripMenuItem"
-        StampaDaSelezioneToolStripMenuItem.Size = New Size(219, 22)
-        StampaDaSelezioneToolStripMenuItem.Text = "Stampa Report da selezione"
+        StampaDaSelezioneToolStripMenuItem.Size = New Size(216, 22)
+        StampaDaSelezioneToolStripMenuItem.Text = "Stampa report da selezione"
         StampaDaSelezioneToolStripMenuItem.ToolTipText = "Stampa Report dei dati Visualizzati"
         ' 
         ' StampaReportElementiToolStripMenuItem
         ' 
         StampaReportElementiToolStripMenuItem.Name = "StampaReportElementiToolStripMenuItem"
-        StampaReportElementiToolStripMenuItem.Size = New Size(219, 22)
-        StampaReportElementiToolStripMenuItem.Text = "Stampa Report elemnti"
+        StampaReportElementiToolStripMenuItem.Size = New Size(216, 22)
+        StampaReportElementiToolStripMenuItem.Text = "Stampa report elemnti"
         StampaReportElementiToolStripMenuItem.ToolTipText = "Stampa Report dei dati presenti nel Data Base"
         ' 
         ' ToolStripSeparator3
@@ -305,7 +303,7 @@ Partial Class FormScatola
         EsciScatolaToolStripButton.Name = "EsciScatolaToolStripButton"
         EsciScatolaToolStripButton.Size = New Size(23, 22)
         EsciScatolaToolStripButton.Text = "ToolStripButton15"
-        EsciScatolaToolStripButton.ToolTipText = "Chiudi finestra Scatola"
+        EsciScatolaToolStripButton.ToolTipText = "Chiudi finestra scatola"
         ' 
         ' AiutoScatolaToolStripButton
         ' 
@@ -332,8 +330,8 @@ Partial Class FormScatola
         NotificaScatolaToolStripStatusLabel.Image = CType(resources.GetObject("NotificaScatolaToolStripStatusLabel.Image"), Image)
         NotificaScatolaToolStripStatusLabel.ImageAlign = ContentAlignment.MiddleLeft
         NotificaScatolaToolStripStatusLabel.Name = "NotificaScatolaToolStripStatusLabel"
-        NotificaScatolaToolStripStatusLabel.Size = New Size(210, 17)
-        NotificaScatolaToolStripStatusLabel.Text = "NotificaScatolaToolStripStatusLabel"
+        NotificaScatolaToolStripStatusLabel.Size = New Size(28, 17)
+        NotificaScatolaToolStripStatusLabel.Text = "-"
         ' 
         ' Label1
         ' 

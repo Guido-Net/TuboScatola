@@ -80,7 +80,6 @@ Partial Class FormTubo
         NotificaTuboLabel.Name = "NotificaTuboLabel"
         NotificaTuboLabel.Size = New Size(590, 57)
         NotificaTuboLabel.TabIndex = 2
-        NotificaTuboLabel.Text = "Label1"
         ' 
         ' TuboToolStrip
         ' 
@@ -224,12 +223,14 @@ Partial Class FormTubo
         StampaReportDaSelezioneToolStripMenuItem.Name = "StampaReportDaSelezioneToolStripMenuItem"
         StampaReportDaSelezioneToolStripMenuItem.Size = New Size(219, 22)
         StampaReportDaSelezioneToolStripMenuItem.Text = "Stampa Report da selezione"
+        StampaReportDaSelezioneToolStripMenuItem.ToolTipText = "Stampa report da selezione"
         ' 
         ' StampaReportElemntiToolStripMenuItem
         ' 
         StampaReportElemntiToolStripMenuItem.Name = "StampaReportElemntiToolStripMenuItem"
         StampaReportElemntiToolStripMenuItem.Size = New Size(219, 22)
         StampaReportElemntiToolStripMenuItem.Text = "Stampa Report elemnti"
+        StampaReportElemntiToolStripMenuItem.ToolTipText = "Stampa report elemnti"
         ' 
         ' ToolStripSeparator3
         ' 
@@ -276,6 +277,7 @@ Partial Class FormTubo
         EsciTuboToolStripButton.Name = "EsciTuboToolStripButton"
         EsciTuboToolStripButton.Size = New Size(23, 22)
         EsciTuboToolStripButton.Text = "Chiudi finestra Tubo"
+        EsciTuboToolStripButton.ToolTipText = "Chiudi finestra tubo"
         ' 
         ' AiutoTuboToolStripButton
         ' 
@@ -300,8 +302,8 @@ Partial Class FormTubo
         ' 
         NotificaTuboToolStripStatusLabel.Image = CType(resources.GetObject("NotificaTuboToolStripStatusLabel.Image"), Image)
         NotificaTuboToolStripStatusLabel.Name = "NotificaTuboToolStripStatusLabel"
-        NotificaTuboToolStripStatusLabel.Size = New Size(200, 17)
-        NotificaTuboToolStripStatusLabel.Text = "NotificaTuboToolStripStatusLabel"
+        NotificaTuboToolStripStatusLabel.Size = New Size(28, 17)
+        NotificaTuboToolStripStatusLabel.Text = "-"
         ' 
         ' Label1
         ' 

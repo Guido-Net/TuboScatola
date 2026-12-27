@@ -99,7 +99,7 @@ Partial Class FormFilo
         InizioFiloToolStripButton.ImageTransparentColor = Color.Magenta
         InizioFiloToolStripButton.Name = "InizioFiloToolStripButton"
         InizioFiloToolStripButton.Size = New Size(23, 22)
-        InizioFiloToolStripButton.Text = "ToolStripButton1"
+        InizioFiloToolStripButton.Text = "Vai all'inizio"
         ' 
         ' IndietroFiloToolStripButton
         ' 
@@ -108,13 +108,14 @@ Partial Class FormFilo
         IndietroFiloToolStripButton.ImageTransparentColor = Color.Magenta
         IndietroFiloToolStripButton.Name = "IndietroFiloToolStripButton"
         IndietroFiloToolStripButton.Size = New Size(23, 22)
-        IndietroFiloToolStripButton.Text = "ToolStripButton2"
+        IndietroFiloToolStripButton.Text = "Vai indietro"
         ' 
         ' NavigazioneFiloToolStripLabel
         ' 
         NavigazioneFiloToolStripLabel.Name = "NavigazioneFiloToolStripLabel"
         NavigazioneFiloToolStripLabel.Size = New Size(12, 22)
         NavigazioneFiloToolStripLabel.Text = "/"
+        NavigazioneFiloToolStripLabel.ToolTipText = "Record selezionato"
         ' 
         ' AvantiFiloToolStripButton
         ' 
@@ -124,6 +125,7 @@ Partial Class FormFilo
         AvantiFiloToolStripButton.Name = "AvantiFiloToolStripButton"
         AvantiFiloToolStripButton.Size = New Size(23, 22)
         AvantiFiloToolStripButton.Text = "ToolStripButton3"
+        AvantiFiloToolStripButton.ToolTipText = "Vai avanti"
         ' 
         ' FineFiloToolStripButton
         ' 
@@ -133,6 +135,7 @@ Partial Class FormFilo
         FineFiloToolStripButton.Name = "FineFiloToolStripButton"
         FineFiloToolStripButton.Size = New Size(23, 22)
         FineFiloToolStripButton.Text = "ToolStripButton4"
+        FineFiloToolStripButton.ToolTipText = "Vai alla fine"
         ' 
         ' ToolStripSeparator1
         ' 
@@ -147,6 +150,7 @@ Partial Class FormFilo
         NuovoFiloToolStripButton.Name = "NuovoFiloToolStripButton"
         NuovoFiloToolStripButton.Size = New Size(23, 22)
         NuovoFiloToolStripButton.Text = "ToolStripButton5"
+        NuovoFiloToolStripButton.ToolTipText = "Nuovo record"
         ' 
         ' SalvaFiloToolStripButton
         ' 
@@ -156,6 +160,7 @@ Partial Class FormFilo
         SalvaFiloToolStripButton.Name = "SalvaFiloToolStripButton"
         SalvaFiloToolStripButton.Size = New Size(23, 22)
         SalvaFiloToolStripButton.Text = "ToolStripButton6"
+        SalvaFiloToolStripButton.ToolTipText = "Salva dati"
         ' 
         ' ModificaFiloToolStripButton
         ' 
@@ -165,6 +170,7 @@ Partial Class FormFilo
         ModificaFiloToolStripButton.Name = "ModificaFiloToolStripButton"
         ModificaFiloToolStripButton.Size = New Size(23, 22)
         ModificaFiloToolStripButton.Text = "ToolStripButton8"
+        ModificaFiloToolStripButton.ToolTipText = "Modifica dati selezionati"
         ' 
         ' EliminaFiloToolStripButton
         ' 
@@ -174,6 +180,7 @@ Partial Class FormFilo
         EliminaFiloToolStripButton.Name = "EliminaFiloToolStripButton"
         EliminaFiloToolStripButton.Size = New Size(23, 22)
         EliminaFiloToolStripButton.Text = "ToolStripButton7"
+        EliminaFiloToolStripButton.ToolTipText = "Elimina dati selezionati"
         ' 
         ' ToolStripSeparator2
         ' 
@@ -188,6 +195,7 @@ Partial Class FormFilo
         RicercaFiloToolStripButton.Name = "RicercaFiloToolStripButton"
         RicercaFiloToolStripButton.Size = New Size(23, 22)
         RicercaFiloToolStripButton.Text = "ToolStripButton9"
+        RicercaFiloToolStripButton.ToolTipText = "Ricerca dati"
         ' 
         ' AnnullaRicercaFiloToolStripButton
         ' 
@@ -197,6 +205,7 @@ Partial Class FormFilo
         AnnullaRicercaFiloToolStripButton.Name = "AnnullaRicercaFiloToolStripButton"
         AnnullaRicercaFiloToolStripButton.Size = New Size(23, 22)
         AnnullaRicercaFiloToolStripButton.Text = "ToolStripButton10"
+        AnnullaRicercaFiloToolStripButton.ToolTipText = "Annulla ricerca"
         ' 
         ' ToolStripButton11
         ' 
@@ -213,12 +222,14 @@ Partial Class FormFilo
         StampaReportDaSelezioneToolStripMenuItem.Name = "StampaReportDaSelezioneToolStripMenuItem"
         StampaReportDaSelezioneToolStripMenuItem.Size = New Size(219, 22)
         StampaReportDaSelezioneToolStripMenuItem.Text = "Stampa Report da selezione"
+        StampaReportDaSelezioneToolStripMenuItem.ToolTipText = "Stampa report da selezione"
         ' 
         ' StampaReportElemntiToolStripMenuItem
         ' 
         StampaReportElemntiToolStripMenuItem.Name = "StampaReportElemntiToolStripMenuItem"
         StampaReportElemntiToolStripMenuItem.Size = New Size(219, 22)
         StampaReportElemntiToolStripMenuItem.Text = "Stampa Report elemnti"
+        StampaReportElemntiToolStripMenuItem.ToolTipText = "Stampa report elementi"
         ' 
         ' ToolStripSeparator3
         ' 
@@ -233,6 +244,7 @@ Partial Class FormFilo
         EsportaDBFiloToolStripButton.Name = "EsportaDBFiloToolStripButton"
         EsportaDBFiloToolStripButton.Size = New Size(23, 22)
         EsportaDBFiloToolStripButton.Text = "ToolStripButton12"
+        EsportaDBFiloToolStripButton.ToolTipText = "Esporta Data Base"
         ' 
         ' ImportaDBFiloToolStripButton
         ' 
@@ -242,6 +254,7 @@ Partial Class FormFilo
         ImportaDBFiloToolStripButton.Name = "ImportaDBFiloToolStripButton"
         ImportaDBFiloToolStripButton.Size = New Size(23, 22)
         ImportaDBFiloToolStripButton.Text = "ToolStripButton13"
+        ImportaDBFiloToolStripButton.ToolTipText = "Importa Data Base"
         ' 
         ' EliminaDBFiloToolStripButton
         ' 
@@ -251,6 +264,7 @@ Partial Class FormFilo
         EliminaDBFiloToolStripButton.Name = "EliminaDBFiloToolStripButton"
         EliminaDBFiloToolStripButton.Size = New Size(23, 22)
         EliminaDBFiloToolStripButton.Text = "ToolStripButton14"
+        EliminaDBFiloToolStripButton.ToolTipText = "Ripulisci Data Base"
         ' 
         ' ToolStripSeparator4
         ' 
@@ -265,6 +279,7 @@ Partial Class FormFilo
         EsciToolStripButton.Name = "EsciToolStripButton"
         EsciToolStripButton.Size = New Size(23, 22)
         EsciToolStripButton.Text = "ToolStripButton15"
+        EsciToolStripButton.ToolTipText = "Chiudi finestra Filo/Cavo"
         ' 
         ' AiutoToolStripButton
         ' 
@@ -275,6 +290,7 @@ Partial Class FormFilo
         AiutoToolStripButton.Name = "AiutoToolStripButton"
         AiutoToolStripButton.Size = New Size(23, 22)
         AiutoToolStripButton.Text = "ToolStripButton16"
+        AiutoToolStripButton.ToolTipText = "Aiuto Filo/Cavo"
         ' 
         ' NotificaFiloStatusStrip
         ' 
@@ -287,8 +303,9 @@ Partial Class FormFilo
         ' 
         ' NotificaFiloToolStripStatusLabel
         ' 
+        NotificaFiloToolStripStatusLabel.Image = CType(resources.GetObject("NotificaFiloToolStripStatusLabel.Image"), Image)
         NotificaFiloToolStripStatusLabel.Name = "NotificaFiloToolStripStatusLabel"
-        NotificaFiloToolStripStatusLabel.Size = New Size(12, 17)
+        NotificaFiloToolStripStatusLabel.Size = New Size(28, 17)
         NotificaFiloToolStripStatusLabel.Text = "-"
         ' 
         ' NoteFiloTextBox
